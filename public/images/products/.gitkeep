@@ -1,0 +1,23 @@
+# Product Images
+
+Place your product images in this folder.
+
+## Recommended Structure:
+
+- `/images/products/` - Main product images
+- Use descriptive filenames (e.g., `salmon-sushi.jpg`, `tuna-sashimi.png`)
+- Recommended formats: JPG, PNG, WebP
+- Recommended size: 800x800px or larger for quality
+
+## Example Usage in Next.js:
+
+```tsx
+import Image from "next/image";
+
+<Image
+  src="/images/products/salmon-sushi.jpg"
+  alt="Salmon Sushi"
+  width={800}
+  height={800}
+/>;
+```
